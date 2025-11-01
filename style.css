@@ -1,0 +1,386 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-image: url("https://tailwindflex.com/storage/thumbnails/soft-color-gradient/canvas.min.webp?v=1");
+    background-repeat: no-repeat;
+    background-size: cover; 
+
+}
+.navbar {
+     background-image: url("https://tailwindflex.com/storage/thumbnails/soft-color-gradient/canvas.min.webp?v=1");
+     background-repeat: no-repeat;
+     background-size: cover;
+     width: 100%;
+     border-radius: 10px;
+     margin: 20px;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);    
+}
+.nav-links {
+    display: flex;
+    justify-content: right;
+    list-style: none;
+    padding: 20px;
+}
+.nav-links li a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    
+    
+}
+.nav-links li a:hover {
+    color: blue;
+    font-weight: bold;
+    transition: 0.3s;
+   text-decoration: underline;
+}
+.home{
+ /* background-image: url("https://tailwindflex.com/storage/thumbnails/soft-color-gradient/canvas.min.webp?v=1"); */
+    background-repeat: no-repeat;
+    background-size: cover;
+     /* box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);     */
+    border-radius: 10px;
+    margin: 20px;
+    display: flex;
+    width: 100%;
+}
+.home-text{
+    width: 50%;
+    padding: 50px;
+}
+.home-text h1{
+    font-size: 34px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    
+}
+.home-text h2{
+    font-size: 24px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:navy;
+
+}
+.home-text p{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    line-height: 1.6;
+}
+.home-image{
+    width: 50%;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.home-image img{
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);   
+    transform: scale(1.0);
+    transition: transform 0.3s ease;
+    margin-left: 30px;
+ 
+ }
+ .home-image img:hover{
+     transform: scale(1.09);
+ }
+
+.about{
+    display: flex;
+    width: 100%;
+    /* background-image: url("https://tailwindflex.com/storage/thumbnails/soft-color-gradient/canvas.min.webp?v=1"); */
+    background-repeat: no-repeat;
+    background-size: cover;
+     /* box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);     */
+    border-radius: 10px;
+    margin: 20px;
+    padding: 50px;
+    text-align: center;
+}
+.about-content{
+    width: 50%;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.about-content h1{
+    text-align: center;
+    font-size: 30px;
+    font-family:Arial, Helvetica, sans-serif;
+    text-decoration: underline;
+}
+.about-content h1:hover{
+    color: blue;
+    transition: 0.3s;
+    cursor: pointer;
+    transform: scale(1.09);
+}
+
+.about-content p{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+.about-image{
+    width: 50%;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.about-image img{
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);   
+    transform: scale(1.0);
+    transition: transform 0.3s ease;
+    margin-left: 30px;
+ 
+ }
+ .about-image img:hover{
+     transform: scale(1.09);
+ }
+ .skill-content h1{
+   text-align: center;
+   text-align: center;
+    font-size: 30px;
+    font-family:Arial, Helvetica, sans-serif;
+ }
+ .skill-content h1:hover{
+    color: blue;
+     transform: scale(1.09);
+ }
+
+ .skill-image{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 5%;
+ }
+  .skill-image h2{
+    text-align: center;
+    text-align: center;
+    font-size: 15px;
+    font-family:Arial, Helvetica, sans-serif;
+     transform: scale(1.09);
+     color:black;
+  }
+  .skill-content h2:hover{
+    color: blue;
+     transform: scale(1.09);
+ }
+ 
+ 
+ .project-content h1{
+   text-align: center;
+   text-align: center;
+    font-size: 30px;
+    font-family:Arial, Helvetica, sans-serif;
+    padding-top: 10%;
+    
+
+ }
+ .project-content h1:hover{
+    color: blue;
+     transform: scale(1.09);
+ }
+ .project-box{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    text-align: center;
+    
+ }
+ .box1{
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);   
+    transform: scale(1.0);
+    transition: transform 0.3s ease;
+    margin-left: 30px;
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 300px;
+    
+
+ }
+ .box2{
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);   
+    transform: scale(1.0);
+    transition: transform 0.3s ease;
+    margin-left: 30px;
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 300px;
+ }
+ .box3{
+    height:200px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);   
+    transform: scale(1.0);
+    transition: transform 0.3s ease;
+    margin-left: 30px;
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 300px;
+    text-align: center;
+ }
+ .project-box2{
+    display: flex;
+    gap: 20px;
+    text-align: center;
+ }
+ .box1  p{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+ }
+.box2 p{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.box3 p{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.project-box img{
+    text-align: center;
+    padding-left: 20px;
+}
+.box1 h2{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.box2 h2{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.box3 h2{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.contact-section{
+  width: 100%;
+  padding: 60px 0;
+   background-image: url("https://tailwindflex.com/storage/thumbnails/soft-color-gradient/canvas.min.webp?v=1");
+    background-repeat: no-repeat;
+    background-size: cover; ;
+  display: flex;
+  justify-content: center;
+}
+
+.contact-box{
+  width: 80%;
+  max-width: 450px;
+  background-image: url("https://tailwindflex.com/storage/thumbnails/soft-color-gradient/canvas.min.webp?v=1");
+    background-repeat: no-repeat;
+    background-size: cover; ;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.contact-box h2{
+  margin-bottom: 10px;
+  font-size: 26px;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact-box p{
+  margin-bottom: 20px;
+  color: #555;
+  font-size: 14px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact-box input,
+.contact-box textarea{
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.contact-box input:focus,
+.contact-box textarea:focus{
+  border-color: #6a72ff;
+  box-shadow: 0 0 6px rgba(106,114,255,0.4);
+}
+
+.contact-box button{
+  width: 150px;
+  height: 45px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg,#6a72ff,#2cc6ff);
+  color: #fff;
+  font-size: 16px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-box button:hover{
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+.home-text button{
+  width: 150px;
+  height: 45px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg,#6a72ff,#2cc6ff);
+  color: #fff;
+  font-size: 16px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home-text button:hover{
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+footer{
+    background-image: url("https://tailwindflex.com/storage/thumbnails/soft-color-gradient/canvas.min.webp?v=1");
+background-repeat: no-repeat;
+    background-size: cover; ;
+  /* color: #fff; */
+  padding: 25px 0;
+  text-align: center;
+  font-family: Arial;
+}
+
+footer h3{
+  margin: 0 0 10px;
+  /* font-weight: 600; */
+
+  font-family: Arial, Helvetica, sans-serif;
+  padding-bottom: 10px;
+}
+
+.social-icons{
+  margin-top: 10px;
+}
+
+.social-icons a{
+  text-decoration: none;
+  /* color: #fff; */
+  font-size: 22px;
+  margin: 0 12px;
+  transition: .3s;
+}
+
+.social-icons a:hover{
+  /* color: #00d0ff; */
+  transform: translateY(-3px);
+}
